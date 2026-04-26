@@ -281,6 +281,8 @@
 "setDefaultCert" = "Panelden Sertifikayı Ayarla"
 "telegramDesc" = "Lütfen Telegram Sohbet Kimliği sağlayın. (botta '/id' komutunu kullanın) veya (@userinfobot)"
 "subscriptionDesc" = "Abonelik URL'inizi bulmak için 'Detaylar'a gidin. Ayrıca, aynı adı birden fazla müşteri için kullanabilirsiniz."
+"shareQuota" = "Paylaşılan Kota"
+"shareQuotaDesc" = "Aynı Abonelik Kimliğini kullanan istemcilerle kotayı paylaşın."
 "info" = "Bilgi"
 "same" = "Aynı"
 "inboundData" = "Gelenin Verileri"
